@@ -1,0 +1,54 @@
+name: glass_calendar
+description: Calm frosted-white smart calendar with AI chat, notes, flashcards, tasks, timer, alarms and photo import.
+publish_to: "none"
+version: 0.3.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  table_calendar: ^3.1.2
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.2.2
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  intl: ">=0.19.0 <1.0.0"
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  flutter_timezone: ">=3.0.1 <5.0.0"
+  image_picker: ^1.1.2
+  http: ^1.2.2
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.4
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  speech_to_text: ^7.0.0
+  home_widget: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.3.3
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#EEF2FB"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
+
+flutter_native_splash:
+  color: "#F8FAFF"
+  image: assets/icon/splash.png
+  color_dark: "#0B0D14"
+  image_dark: assets/icon/splash.png
